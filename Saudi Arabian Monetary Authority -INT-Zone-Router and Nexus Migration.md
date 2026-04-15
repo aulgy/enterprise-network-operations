@@ -1,4 +1,4 @@
-# Secure & High-Availability Network Activity – KDC INT Zone (Regulated Environment)
+# Secure & High-Availability Network Activity – SAMA- Saudi Central Bank (Regulated Environment)
 
 ## Context
 Completed a two-day planned network activity within the Data Center KDC zone of a regulated
