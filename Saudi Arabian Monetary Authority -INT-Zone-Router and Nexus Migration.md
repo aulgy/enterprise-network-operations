@@ -2,7 +2,7 @@
 
 ## Context
 Completed a two-day planned network activity within the Data Center KDC zone of a regulated
-financial environment (SAMA). The activity was split across two maintenance windows
+financial environment Saudi Central Bank (SAMA). The activity was split across two maintenance windows
 due to downtime and risk constraints, ensuring controlled execution and service stability.
 
 The scope covered both enterprise edge routing and access switching infrastructure,
